@@ -35,7 +35,13 @@ const AllContractsTable = ({ contracts, getProviderNameFunction, columns }) => {
       ? JSON.parse(contract.rate.replace(/'/g, '"'))
       : { denom: "", amount: "" };
 
-    const status = contract.completed ? "Completed" : "In Progress";
+      const statusMap = {
+        ACTIVE: "Active",
+        EXPIRED: "Expired",
+        COMPLETED: "Completed",
+      };
+      
+      const status = statusMap[contract.status] || "Unknown";
 
     const providerId = contract.provider || "";
     const providerShort = providerId.slice(-4);
@@ -45,7 +51,7 @@ const AllContractsTable = ({ contracts, getProviderNameFunction, columns }) => {
         ? getProviderNameFunction(providerId)
         : `${providerId.slice(0, 12)}...`);
 
-    let timeRemaining = "-";
+    let timeRemaining = contract.expired === true ? "Expired" : "-";
     if (
       !heightLoading &&
       !spbLoading &&

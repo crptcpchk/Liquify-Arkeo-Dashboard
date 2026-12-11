@@ -11,9 +11,9 @@ export const DataProvider = ({ children }) => {
     const fetchAllData = async () => {
       try {
         const apiURLs = [
-          "https://arkeo-api.liquify.com/arkeo/api/providers",
-          "https://arkeo-api.liquify.com/arkeo/api/chains",
-          "https://arkeo-api.liquify.com/arkeo/api/network",
+          "https://arkeo-api.crptcpchk.com/arkeo/services/providers",
+          "https://arkeo-api.crptcpchk.com/arkeo/services/chains",
+          "https://arkeo-api.crptcpchk.com/arkeo/services/network",
         ];
 
         const responses = await Promise.all(apiURLs.map((url) => fetch(url)));

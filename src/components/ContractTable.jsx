@@ -24,9 +24,14 @@ const ContractTable = ({
   const visibleContracts = React.useMemo(() => {
     switch (filterType) {
       case "ACTIVE":
-        return contracts?.filter((c) => c.completed === null);
+        return contracts?.filter((c) => c.active === true);
+  
+      case "EXPIRED":
+        return contracts?.filter((c) => c.expired === true);
+  
       case "COMPLETED":
-        return contracts?.filter((c) => c.completed !== null);
+        return contracts?.filter((c) => c.completed === true);
+  
       default:
         return contracts;
     }
@@ -37,7 +42,13 @@ const ContractTable = ({
       ? JSON.parse(contract.rate.replace(/'/g, '"'))
       : { denom: "", amount: "" };
 
-    const status = contract.completed === null ? "In Progress" : "Completed";
+    const statusMap = {
+      ACTIVE: "Active",
+      EXPIRED: "Expired",
+      COMPLETED: "Completed",
+    };
+    
+    const status = statusMap[contract.status] || "Unknown";
     const serviceNumber = contract.service;
     const type = contract.type || "-";
     const settlementHeight = contract.settlement_height ?? "-";
@@ -54,7 +65,7 @@ const ContractTable = ({
       ? contract.queries_per_minute
       : "-";
 
-    let timeRemaining = "-";
+    let timeRemaining = contract.expired === true ? "Expired" : "-";
     if (
       !heightLoading &&
       !spbLoading &&

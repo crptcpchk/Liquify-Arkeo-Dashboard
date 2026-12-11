@@ -52,6 +52,12 @@ const AllContracts = () => {
         isLoading: activeLoading,
         error: activeError,
       };
+    } else if (filterType === "EXPIRED") {
+      return {
+        contractsData: allData,
+        isLoading: allLoading,
+        error: allError,
+      };
     } else {
       return {
         contractsData: completedData,
@@ -77,15 +83,28 @@ const AllContracts = () => {
     [contractsData]
   );
 
+  const contractsByStatus = useMemo(() => {
+    if (filterType === "EXPIRED") {
+      return contractsArray.filter((c) => c.expired === true);
+    }
+  
+    return contractsArray;
+  }, [contractsArray, filterType]);
+  
   const contractsByType = useMemo(() => {
-    if (typeFilter === "ALL") return contractsArray;
-    const canon = typeFilter.toUpperCase(); // "PAY AS YOU GO" | "SUBSCRIPTION"
-    return contractsArray.filter((c) => (c.type || "").toUpperCase() === canon);
-  }, [contractsArray, typeFilter]);
+    if (typeFilter === "ALL") return contractsByStatus;
+  
+    const canon = typeFilter.toUpperCase();
+  
+    return contractsByStatus.filter(
+      (c) => (c.type || "").toUpperCase() === canon
+    );
+  }, [contractsByStatus, typeFilter]);
 
   const statusOptions = [
     { value: "ALL", label: "ALL" },
     { value: "ACTIVE", label: "ACTIVE" },
+    { value: "EXPIRED", label: "EXPIRED" },
     { value: "COMPLETED", label: "COMPLETED" },
   ];
 

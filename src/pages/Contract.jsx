@@ -29,6 +29,7 @@ const Contract = () => {
   const statusOptions = [
     { value: "ALL", label: "ALL" },
     { value: "ACTIVE", label: "ACTIVE" },
+    { value: "EXPIRED", label: "EXPIRED" },
     { value: "COMPLETED", label: "COMPLETED" },
   ];
 
