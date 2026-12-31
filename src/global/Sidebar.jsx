@@ -13,7 +13,7 @@ const Item = ({ title, to, icon, currentPath, external = false }) => {
 
   if (external) {
     return (
-      <MenuItem icon={icon} style={{ color: "white" }}>
+      <MenuItem icon={icon} style={{ color: "#fff5ee" }}>
         <a href={to} target="_blank" rel="noopener noreferrer">
           <Typography>{title}</Typography>
         </a>
@@ -42,7 +42,7 @@ const Sidebar = ({ isSidebar }) => {
       sx={{
         height: "100%",
         "& .pro-sidebar-inner": {
-          background: `#21233F`,
+          background: `#082F27`,
         },
 
         "& .pro-icon-wrapper": {
@@ -65,7 +65,7 @@ const Sidebar = ({ isSidebar }) => {
           transition: "all 0.3s ease",
         },
         "& .pro-inner-item:hover": {
-          color: "#868dfb !important",
+          color: "#C9A962 !important",
         },
 
         "& .pro-menu-item.active": {
@@ -156,7 +156,7 @@ const Sidebar = ({ isSidebar }) => {
             />
 
             <Item
-              title="Docs"
+              title="Information"
               to="/docs"
               icon={<ArticleIcon style={{ width: "30px", height: "30px" }} />}
               currentPath={currentPath}

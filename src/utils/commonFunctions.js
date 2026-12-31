@@ -18,6 +18,47 @@ import {
   SolIcon,
   EthereumClassicIcon,
   CardanoIcon,
+  BaseIcon,
+  ArbitrumIcon,
+  AptosIcon,
+  CeloIcon,
+  ZKSyncIcon,
+  FtmIcon,
+  InjIcon,
+  KavaIcon,
+  LineaIcon,
+  MantleIcon,
+  NearIcon,
+  SeiIcon,
+  SuiIcon,
+  XdaiIcon,
+  TaoIcon,
+  AgoricIcon,
+  AkashIcon,
+  AlloraIcon,
+  BabylonIcon,
+  BeraIcon,
+  TrxIcon,
+  CereIcon,
+  CheqdIcon,
+  CroIcon,
+  DashIcon,
+  DymIcon,
+  ErowanIcon,
+  EvmosIcon,
+  FilIcon,
+  FlareIcon,
+  FlowIcon,
+  FuseIcon,
+  GlmrIcon,
+  HbarIcon,
+  HoprIcon,
+  ImxIcon,
+  InitiaIcon,
+  JackalIcon,
+  JunoIcon,
+  KlayIcon,
+  MantaIcon,
 } from "../assets";
 
 // TO DO - Replace Osmosis logo
@@ -61,6 +102,88 @@ export const getServiceIconPath = (serviceName = "", isDarkMode = false) => {
     return SolIcon;
   } else if (lowerName.includes("thorchain")) {
     return ThorchainIcon;
+  } else if (lowerName.includes("base")) {
+    return BaseIcon;
+  } else if (lowerName.includes("arbitrum")) {
+    return ArbitrumIcon;
+  } else if (lowerName.includes("aptos")) {
+    return AptosIcon;
+  } else if (lowerName.includes("celo")) {
+    return CeloIcon;
+  } else if (lowerName.includes("zksync")) {
+    return ZKSyncIcon;
+  } else if (lowerName.includes("ftm")) {
+    return FtmIcon;
+  } else if (lowerName.includes("inj")) {
+    return InjIcon;
+  } else if (lowerName.includes("kava")) {
+    return KavaIcon;
+  } else if (lowerName.includes("linea")) {
+    return LineaIcon;
+  } else if (lowerName.includes("mantle")) {
+    return MantleIcon;
+  } else if (lowerName.includes("near")) {
+    return NearIcon;
+  } else if (lowerName.includes("sei")) {
+    return SeiIcon;
+  } else if (lowerName.includes("sui")) {
+    return SuiIcon;
+  } else if (lowerName.includes("xdai")) {
+    return XdaiIcon;
+  } else if (lowerName.includes("tao")) {
+    return TaoIcon;
+  } else if (lowerName.includes("agoric")) {
+    return AgoricIcon;
+  } else if (lowerName.includes("akash")) {
+    return AkashIcon;
+  } else if (lowerName.includes("allora")) {
+    return AlloraIcon;
+  } else if (lowerName.includes("babylon")) {
+    return BabylonIcon;
+  } else if (lowerName.includes("bera")) {
+    return BeraIcon;
+  } else if (lowerName.includes("trx")) {
+    return TrxIcon;
+  } else if (lowerName.includes("cere")) {
+    return CereIcon;
+  } else if (lowerName.includes("cheqd")) {
+    return CheqdIcon;
+  } else if (lowerName.includes("cro")) {
+    return CroIcon;
+  } else if (lowerName.includes("dash")) {
+    return DashIcon;
+  } else if (lowerName.includes("dym")) {
+    return DymIcon;
+  } else if (lowerName.includes("erowan")) {
+    return ErowanIcon;
+  } else if (lowerName.includes("evmos")) {
+    return EvmosIcon;
+  } else if (lowerName.includes("fil")) {
+    return FilIcon;
+  } else if (lowerName.includes("flare")) {
+    return FlareIcon;
+  } else if (lowerName.includes("flow")) {
+    return FlowIcon;
+  } else if (lowerName.includes("fuse")) {
+    return FuseIcon;
+  } else if (lowerName.includes("glmr")) {
+    return GlmrIcon;
+  } else if (lowerName.includes("hbar")) {
+    return HbarIcon;
+  } else if (lowerName.includes("hopr")) {
+    return HoprIcon;
+  } else if (lowerName.includes("imx")) {
+    return ImxIcon;
+  } else if (lowerName.includes("initia")) {
+    return InitiaIcon;
+  } else if (lowerName.includes("jackal")) {
+    return JackalIcon;
+  } else if (lowerName.includes("juno")) {
+    return JunoIcon;
+  } else if (lowerName.includes("klay")) {
+    return KlayIcon;
+  } else if (lowerName.includes("manta")) {
+    return MantaIcon;
   }
 
   return DefaultIcon;

@@ -49,7 +49,7 @@ const ProgressBarsServices = () => {
   return (
     <GenericProgressBars
       data={items}
-      barColor="#186bf9"
+      barColor="#C9A962"
       maxLabelLength={null}
     />
   );

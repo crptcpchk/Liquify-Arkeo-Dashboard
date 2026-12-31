@@ -3,10 +3,10 @@ import { Button, ButtonGroup } from "@mui/material";
 
 const PillFilterButtonGroup = ({ value, options, onChange, sx }) => {
   const buttonStyles = (optionValue) => ({
-    backgroundColor: value === optionValue ? "#1D8AED" : "#BABABA80",
+    backgroundColor: value === optionValue ? "#0F2822" : "#BABABA80",
     color: value === optionValue ? "#FFFFFF" : "#000000",
     "&:hover": {
-      backgroundColor: value === optionValue ? "#1577C2" : "#BABABA",
+      backgroundColor: value === optionValue ? "#0F1C1A" : "#BABABA",
     },
   });
 

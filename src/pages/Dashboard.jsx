@@ -88,14 +88,20 @@ const Dashboard = () => {
 
   const filteredContracts = useMemo(() => {
     if (!allContractsData) return [];
+
     const contractsArray = Object.values(allContractsData);
+
     if (filterType === "ALL") {
       return contractsArray;
     } else if (filterType === "ACTIVE") {
-      return contractsArray.filter((c) => c.completed === false);
-    } else {
+      return contractsArray.filter((c) => c.completed === false && !c.expired);
+    } else if (filterType === "EXPIRED") {
+      return contractsArray.filter((c) => c.expired === true);
+    } else if (filterType === "COMPLETED") {
       return contractsArray.filter((c) => c.completed === true);
     }
+
+    return contractsArray;
   }, [allContractsData, filterType]);
 
   const contractDistributionData = useMemo(() => {
@@ -106,9 +112,9 @@ const Dashboard = () => {
     });
 
     const colorPalette = [
-      "#176BF8",
+      "#0F2822",
       "#46ECBC",
-      "#1e5be0",
+      "#0F2822",
       "#FF8C00",
       "#FF69B4",
       "#ADFF2F",
@@ -326,6 +332,8 @@ const Dashboard = () => {
                     ? "No contracts to show"
                     : filterType === "ACTIVE"
                     ? "No active contracts to show"
+                    : filterType === "EXPIRED"
+                    ? "No expired contracts to show"
                     : "No completed contracts to show"}
                 </Typography>
               ) : (

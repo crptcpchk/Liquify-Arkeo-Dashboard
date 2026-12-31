@@ -18,11 +18,11 @@ const ExploreBar = () => {
             onClick={() => handleButtonClick(button)}
             sx={{
               borderRadius: "25px",
-              backgroundColor: selectedButton === button ? "#176BF8" : "white",
+              backgroundColor: selectedButton === button ? "#0F2822" : "white",
               color: selectedButton === button ? "white" : "black",
               "&:hover": {
                 backgroundColor:
-                  selectedButton === button ? "#176BF8" : "#f0f0f0",
+                  selectedButton === button ? "#0F1C1A" : "#f0f0f0",
               },
             }}
           >

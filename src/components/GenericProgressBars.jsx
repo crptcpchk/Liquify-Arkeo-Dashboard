@@ -14,7 +14,7 @@ const GenericProgressBars = ({
   data,
   maxVisible = 5,
   maxLabelLength = null,
-  barColor = "#176BF8",
+  barColor = "#0F1C1A",
 }) => {
   const theme = useTheme();
   const colors = tokens(theme.palette.mode);
@@ -103,7 +103,7 @@ const GenericProgressBars = ({
             onClick={() => setShowAll(!showAll)}
             sx={{
               userSelect: "none",
-              backgroundColor: "#166cf9",
+              backgroundColor: "#0F2822",
               borderRadius: "20px",
               px: 2,
               py: 1,

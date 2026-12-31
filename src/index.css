@@ -1,4 +1,16 @@
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700;800;900&display=swap");
+/* makeLOVE / Arkeo dashboard color palette */
+:root {
+  --color-background: #043729;
+  --color-toolbar: #0F1C1A;
+  --color-text-primary: #fff5ee;
+  --color-text-secondary: #5A7D7C;
+  --color-accent: #C9A962;
+  --color-muted: #8B867E;
+  --color-surface: #0F1C1A;
+  --color-border: rgba(201, 169, 98, 0.35);
+}
+
 html,
 body,
 #root,
@@ -7,7 +19,8 @@ body,
   height: 100%;
   width: 100%;
   font-family: "poppins", sans-serif;
-  background-color: #080b2a;
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
 }
 
 /* main {
@@ -43,17 +56,18 @@ body,
 
 /* Track */
 ::-webkit-scrollbar-track {
-  background: #e0e0e0;
+  background: var(--color-toolbar);
 }
 
 /* Handle */
 ::-webkit-scrollbar-thumb {
-  background: #888;
+  background: var(--color-muted);
+  border-radius: 5px;
 }
 
 /* Handle on hover */
 ::-webkit-scrollbar-thumb:hover {
-  background: #555;
+  background: var(--color-text-secondary);
 }
 
 h1 {
@@ -62,13 +76,13 @@ h1 {
 }
 
 .gradient-border {
-  background: linear-gradient(to right, #1e5be0, #46ecbc);
+  background: linear-gradient(to right, var(--color-accent), var(--color-text-secondary));
   border-radius: 10px;
 }
 
 .box {
   position: relative;
-  background: #141735;
+  background: var(--color-surface);
   border-radius: 10px;
   height: 98.5%;
   width: 99.8%;
@@ -76,7 +90,7 @@ h1 {
 
 .middle-box {
   position: relative;
-  background: #141735;
+  background: var(--color-surface);
   border-radius: 10px;
   height: 98.5%;
   width: 99.6%;
@@ -104,7 +118,7 @@ h1 {
 }
 
 .hexmap-dark::before {
-  background-color: rgba(8, 11, 42, 0.4);
+  background-color: rgba(4, 55, 41, 0.4);
 }
 
 .hexmap-light::before {
@@ -113,6 +127,15 @@ h1 {
 
 * {
   box-sizing: border-box;
+}
+
+body {
+  color: var(--color-text-primary);
+}
+
+::placeholder {
+  color: var(--color-muted);
+  opacity: 1;
 }
 
 .gradient-border-mask {
@@ -139,7 +162,7 @@ h1 {
   bottom: 0;
   border-radius: 10px;
   border: 1px solid transparent;
-  background: linear-gradient(240deg, #1e5be0, #46ecbc) border-box;
+  background: linear-gradient(240deg, var(--color-accent), var(--color-text-secondary)) border-box;
   -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: destination-out;
   mask-composite: exclude;
@@ -170,7 +193,7 @@ h1 {
   bottom: 0;
   border-radius: 25px;
   border: 1px solid transparent;
-  background: linear-gradient(240deg, #1e5be0, #46ecbc) border-box;
+  background: linear-gradient(240deg, var(--color-accent), var(--color-text-secondary)) border-box;
   -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: destination-out;
   mask-composite: exclude;
@@ -200,7 +223,7 @@ h1 {
   bottom: 0;
   border-radius: 10px;
   border: 1px solid transparent;
-  background: linear-gradient(240deg, #1e5be0, #46ecbc) border-box;
+  background: linear-gradient(240deg, var(--color-accent), var(--color-text-secondary)) border-box;
   -webkit-mask: linear-gradient(#fff 0 0) padding-box, linear-gradient(#fff 0 0);
   -webkit-mask-composite: destination-out;
   mask-composite: exclude;
@@ -211,11 +234,10 @@ h1 {
 </div>  */
 
 .category {
-  background-color: #3be0fe;
-  border: 1px solid;
+  background-color: var(--color-accent);
+  border: 1px solid var(--color-accent);
   border-radius: 5px;
-
-  color: black;
+  color: var(--color-toolbar);
   padding: 5px;
   margin-bottom: 101px;
   display: inline-block;
@@ -226,8 +248,8 @@ h1 {
 }
 
 .save-button {
-  color: #ffffff !important;
-  background-color: #1d8aed !important;
+  color: var(--color-toolbar) !important;
+  background-color: var(--color-accent) !important;
   border-color: transparent !important;
   border-radius: 25px !important;
   font-size: 14px !important;

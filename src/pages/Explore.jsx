@@ -58,8 +58,8 @@ const Explore = () => {
                 borderColor: "grey",
               },
               "& .MuiPaginationItem-root.Mui-selected": {
-                color: "#176BF8",
-                borderColor: "#176BF8",
+                color: "#0F2822",
+                borderColor: "#0F2822",
                 backgroundColor: "transparent",
               },
             }}

@@ -18,7 +18,7 @@ const Footer = () => {
         alignItems: "center",
         py: 1,
 
-        backgroundColor: "#121533",
+        backgroundColor: "#142923",
         width: "100%",
       }}
     >
@@ -47,26 +47,6 @@ const Footer = () => {
               alt="Liquify Logo"
               style={{ width: "120px", verticalAlign: "middle" }}
             />
-          </Link>
-        </Grid>
-
-        <Grid item style={{ textAlign: "right", marginRight: "10px" }}>
-          <Link href={GithubUrl} target="_blank" rel="noopener noreferrer">
-            <IconButton aria-label="GitHub" size="large">
-              <GitHubIcon fontSize="large" style={{ color: "white" }} />
-            </IconButton>
-          </Link>
-          <Link href={XUrl} target="_blank" rel="noopener noreferrer">
-            {" "}
-            <IconButton aria-label="X" size="large">
-              <XIcon fontSize="large" style={{ color: "white" }} />
-            </IconButton>
-          </Link>
-          <Link href={`mailto:${EmailUrl}`}>
-            {" "}
-            <IconButton aria-label="Email" size="large">
-              <EmailIcon fontSize="large" style={{ color: "white" }} />
-            </IconButton>
           </Link>
         </Grid>
       </Grid>

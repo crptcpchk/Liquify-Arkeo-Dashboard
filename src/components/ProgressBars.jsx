@@ -117,7 +117,7 @@ const ProgressBars = ({ offset }) => {
                   borderRadius: 25,
                   backgroundColor: "#D9D9D9",
                   "& .MuiLinearProgress-bar": {
-                    backgroundColor: "#176BF8",
+                    backgroundColor: "#0F2822",
                     borderRadius: 10,
                   },
                 }}
@@ -144,8 +144,8 @@ const ProgressBars = ({ offset }) => {
               color: showAll ? "#000" : "#000",
               borderColor: "#bababa",
               "&:hover": {
-                borderColor: "#176BF8",
-                color: "#176BF8",
+                borderColor: "#0F2822",
+                color: "#0F2822",
               },
             }}
           >

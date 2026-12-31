@@ -104,7 +104,7 @@ const ProviderPerformanceChart = ({ data }) => {
           legendOffset: -50,
           legendPosition: "middle",
         }}
-        colors={["#166cf9"]}
+        colors={["#0F2822"]}
         enablePoints={true}
         enableArea={true}
         areaOpacity={0.1}

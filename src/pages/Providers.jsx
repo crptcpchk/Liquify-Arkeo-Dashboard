@@ -297,8 +297,8 @@ const Providers = () => {
                 borderColor: "grey",
               },
               "& .MuiPaginationItem-root.Mui-selected": {
-                color: "#176BF8",
-                borderColor: "#176BF8",
+                color: "#12da50",
+                borderColor: "#12da50",
                 backgroundColor: "transparent",
               },
             }}

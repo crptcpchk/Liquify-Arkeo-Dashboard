@@ -14,7 +14,7 @@ export const useProviderLocations = () => {
     const colorPalette = [
       "#176BF8",
       "#46ECBC",
-      "#1e5be0",
+      "#0F2822",
       "#FF8C00",
       "#FF69B4",
       "#ADFF2F",

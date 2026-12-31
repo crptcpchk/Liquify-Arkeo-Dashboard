@@ -14,7 +14,7 @@ const Topbar = () => {
       display="flex"
       justifyContent="space-between"
       p={2}
-      backgroundColor="#121533;"
+      backgroundColor="#0F1C1A;"
     >
       <Box
         display="flex"
@@ -23,26 +23,9 @@ const Topbar = () => {
         borderRadius="3px"
         marginLeft="20px"
       >
-        <Typography variant="h5" style={{ color: "white" }}>
+        <Typography variant="h5" style={{ color: "#fff5ee" }}>
           Welcome to Arkeo Dashboard
         </Typography>
-        <Typography variant="h7" style={{ color: "white" }}>
-          You can find the latest network stats here
-        </Typography>
-      </Box>
-
-      <Box display="flex">
-        <IconButton
-          size="large"
-          onClick={colorMode.toggleColorMode}
-          style={{ color: "white" }}
-        >
-          {theme.palette.mode === "dark" ? (
-            <LightModeOutlinedIcon fontSize="17px" />
-          ) : (
-            <DarkModeOutlinedIcon fontSize="17px" />
-          )}
-        </IconButton>
       </Box>
     </Box>
   );

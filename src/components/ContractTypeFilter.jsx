@@ -2,10 +2,10 @@ import { Button, ButtonGroup } from "@mui/material";
 
 const ContractTypeFilter = ({ filterType, setFilterType }) => {
   const buttonStyles = (type) => ({
-    backgroundColor: filterType === type ? " #1D8AED" : "#BABABA80",
+    backgroundColor: filterType === type ? " #0F2822" : "#BABABA80", /*#1D8AED*/
     color: filterType === type ? "#FFFFFF" : "#000000",
     "&:hover": {
-      backgroundColor: filterType === type ? " #1577C2" : "#BABABA",
+      backgroundColor: filterType === type ? " #0F1C1A" : "#BABABA",  /*#1577C2*/
     },
   });
 
